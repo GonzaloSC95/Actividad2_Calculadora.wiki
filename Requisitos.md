@@ -1,5 +1,3 @@
-## Especificaciones técnicas
+## Sofware
 
-Para poder ejecutar este programa, necesitas tener instalado...
-
-* **JVM** en su versión 11 o superior.
+* **JVM** en su versión **11** o superior.
