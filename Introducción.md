@@ -1,5 +1,3 @@
-Te presentamos la app **Calculator**, una calculadora inspirada en la interfaz gráfica de las calculadoras **Ios**.
-
 ## Usuarios de acceso
 
 Para poder utilizar esta aplicación deberás acceder con uno de estos dos usuarios,
