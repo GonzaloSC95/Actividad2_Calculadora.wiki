@@ -6,26 +6,26 @@ una BBDD más amplia.
 
 ### Usuarios
 
-1. Gonzalo
-2. Raquel
+* Gonzalo
+* Raquel
 
 ### Contraseñas
 
-Raíz cúbica: **calculator1234**
+* Raíz cúbica: **calculator1234**
 
 ## Funcionalidad
 
 ### Operaciones básicas
 
-1. Sumar
-2. Restar
-3. Dividir
-4. Multiplicar
+* Sumar
+* Restar
+* Dividir
+* Multiplicar
 
 ### Operaciones extra
 
-1. Raíz cúbica
-2. Raíz cuadrada
+* Raíz cúbica
+* Raíz cuadrada
 
 
 
