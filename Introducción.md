@@ -20,10 +20,7 @@ También dispone de 2 operaciones extra:
 1. Raíz cúbica
 2. Raíz cuadrada
 
-Este es el aspecto de su interfaz gráfica:
 
-![GitHub GUI](/img/GUI.jpg)
-Format: ![Alt Text](url)
 
 
 
