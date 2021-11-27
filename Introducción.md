@@ -1,28 +1,30 @@
-## Acceso
+# Acceso
 
 Para poder utilizar esta aplicación deberás acceder con uno de estos dos usuarios,
 ya que por el momento son los únicos registrados, en versiones futuras incorporaremos 
 una BBDD más amplia.
 
-### Usuarios
+## Usuarios
 
 * Gonzalo
 * Raquel
 
-### Contraseñas
+## Contraseñas
 
-* Raíz cúbica: **calculator1234**
+### Raíz cúbica
+ 
+* calculator1234
 
-## Funcionalidad
+# Funcionalidad
 
-### Operaciones básicas
+## Operaciones básicas
 
 * Sumar
 * Restar
 * Dividir
 * Multiplicar
 
-### Operaciones extra
+## Operaciones extra
 
 * Raíz cúbica
 * Raíz cuadrada
