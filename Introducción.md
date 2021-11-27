@@ -1,4 +1,4 @@
-## Usuarios de acceso
+##Acceso
 
 Para poder utilizar esta aplicación deberás acceder con uno de estos dos usuarios,
 ya que por el momento son los únicos registrados, en versiones futuras incorporaremos 
