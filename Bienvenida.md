@@ -1,5 +1,3 @@
-# Bienvenido
-
 Te presentamos la app **Calculator**, una calculadora inspirada en la interfaz gráfica de las calculadoras **Ios**.
 
 Su funcionalidad consiste en el calculo de 4 operaciones básicas:
