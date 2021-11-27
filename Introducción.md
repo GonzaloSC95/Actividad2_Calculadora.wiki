@@ -1,6 +1,6 @@
 # Acceso
 
-Para poder utilizar esta aplicación deberás acceder con uno de estos dos usuarios,
+Para poder utilizar esta aplicación deberás acceder con uno de los siguientes usuarios,
 ya que por el momento son los únicos registrados, en versiones futuras incorporaremos 
 una BBDD más amplia.
 
